@@ -1,0 +1,1 @@
+<img src="https://raw.githubusercontent.com/brvtalcake/zerOS/05743afdf7da48742c4ddd42b3a0c3161e28c41b/zerOS/src/kernel/assets/logo/zeros-high-resolution-logo-white-transparent.svg" alt="zerOS logo" width=200px height=125px>
